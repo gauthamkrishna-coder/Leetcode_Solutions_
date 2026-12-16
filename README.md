@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1510-stone-game-iv) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Brainteaser
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3404-count-special-subsequences](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3404-count-special-subsequences) |
 | [3483-unique-3-digit-even-numbers](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3731-find-missing-elements) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 ## Recursion
 |  |

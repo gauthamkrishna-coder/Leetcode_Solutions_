@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1406-stone-game-iii) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1865-finding-pairs-with-a-certain-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0200-number-of-islands) |
 | [0749-contain-virus](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0749-contain-virus) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0200-number-of-islands) |
 | [0749-contain-virus](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0749-contain-virus) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -288,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0212-word-search-ii) |
 | [0289-game-of-life](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0289-game-of-life) |
 | [0749-contain-virus](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/0749-contain-virus) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauthamkrishna-coder/Leetcode_Solutions_/tree/master/1992-find-all-groups-of-farmland) |
 ## Monotonic Stack
 |  |
 | ------- |
